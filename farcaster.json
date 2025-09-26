@@ -1,0 +1,36 @@
+{
+  "accountAssociation": {
+    "header": "eyJmaWQiOjEzMjE3MTcsInR5cGUiOiJhdXRoIiwia2V5IjoiMHhDZDczRjMwNjhBMzkyNGM1YTQzZDNhMTE3OTIwMjQxMzNkMEJFNkI3In0",
+    "payload": "eyJkb21haW4iOiJjb252ZXJzYXRpb24tcm9wZS00OTcuYXBwLm9oYXJhLmFpIn0",
+    "signature": "D5k4hnEI/miwP+MYWGgKt41FYZuC+51RAO3ZM9AMgG5VxrQ+NkqeKjmpRsI2dG9b9aNVRwoKvCyLQj/dwnflxRw="
+  },
+  "name": "Ambient Portable",
+  "iconUrl": "https://conversation-rope-497.app.ohara.ai/icon.png",
+  "subtitle": "Create therapeutic binaural beats & ambient soundscapes",
+  "description": "Experience therapeutic binaural audio synthesis with Ambient Portable. Create unique soundscapes using binaural oscillators, drone layers, and ambient noise generators. Mint your configurations as NFTs on Base blockchain to preserve and share your therapeutic audio creations.",
+  "primaryCategory": "music",
+  "screenshotUrls": [
+    "https://conversation-rope-497.app.ohara.ai/screenshot1.png"
+  ],
+  "imageUrl": "https://conversation-rope-497.app.ohara.ai/image.png",
+  "heroImageUrl": "https://conversation-rope-497.app.ohara.ai/hero.png",
+  "splashImageUrl": "https://conversation-rope-497.app.ohara.ai/splash.png",
+  "splashBackgroundColor": "#222222",
+  "tags": ["binaural", "ambient", "sound", "synthesizer", "nft", "base", "audio", "meditation", "therapy"],
+  "tagline": "Mint Your Ambient Soundscapes on Base",
+  "buttonTitle": "Open Ambient Portable",
+  "ogTitle": "Ambient Portable – Binaural Sound Synthesizer",
+  "ogDescription": "Create therapeutic binaural beats and ambient soundscapes. Mint your unique audio configurations as NFTs on Base blockchain.",
+  "ogImageUrl": "https://conversation-rope-497.app.ohara.ai/og-image.png",
+  "castShareUrl": "https://warpcast.com/~/compose?text=Check+out+Ambient+Portable+%E2%80%93+Create+therapeutic+binaural+soundscapes+and+mint+them+as+NFTs+on+Base!&embeds[]=https://conversation-rope-497.app.ohara.ai",
+  "homeUrl": "https://conversation-rope-497.app.ohara.ai",
+  "webhookUrl": "https://conversation-rope-497.app.ohara.ai/api/webhook",
+  "frame": {
+    "version": "1",
+    "name": "Ambient Portable",
+    "iconUrl": "https://conversation-rope-497.app.ohara.ai/icon.png",
+    "splashImageUrl": "https://conversation-rope-497.app.ohara.ai/splash.png",
+    "splashBackgroundColor": "#222222",
+    "homeUrl": "https://conversation-rope-497.app.ohara.ai"
+  }
+}
